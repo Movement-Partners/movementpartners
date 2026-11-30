@@ -469,6 +469,27 @@ footer p { max-width:42ch; font-size:14px; font-style:italic; line-height:1.5; }
   font-weight: 400;
   letter-spacing: -.045em;
 }
+.site-content .home-lead .tag,
+.site-content.how-content .opening h1 {
+  color: var(--blue);
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(30px, 3vw, 42px);
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -.045em;
+}
+.site-content.how-content .journey h2 {
+  margin: 12px 0;
+  color: var(--blue);
+  font-family: 'Arial Black', 'Arial Bold', Arial, sans-serif;
+  font-size: clamp(16px, 1.4vw, 19px);
+  font-weight: 900;
+  line-height: 1.55;
+  letter-spacing: normal;
+  text-transform: uppercase;
+  -webkit-text-stroke: .5px currentColor;
+}
 .team-content .founder-title { margin-block: 0; }
 .team-volunteers {
   display: flex;
