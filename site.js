@@ -19,23 +19,31 @@ if (inquiry) {
   if (Array.from(type.options).some(option => option.value === requested)) {
     type.value = requested;
   }
-  inquiry.querySelector('button').disabled = false;
-  inquiry.addEventListener('submit', (event) => {
+  const submitButton = inquiry.querySelector('button[type="submit"]');
+  const status = inquiry.querySelector('[role="status"]');
+
+  inquiry.addEventListener('submit', async (event) => {
     event.preventDefault();
-    const lines = [
-      'Movement Partners inquiry draft',
-      'Name: ' + inquiry.querySelector('#name').value,
-      'Email: ' + inquiry.querySelector('#email').value,
-      'Inquiry type: ' + type.selectedOptions[0].text,
-      '',
-      inquiry.querySelector('textarea').value
-    ];
-    const url = URL.createObjectURL(new Blob([lines.join('\n')], {type: 'text/plain'}));
-    const download = document.createElement('a');
-    download.href = url;
-    download.download = 'movement-partners-inquiry.txt';
-    download.click();
-    setTimeout(() => URL.revokeObjectURL(url), 10000);
-    inquiry.querySelector('[role=status]').textContent = 'Draft download requested. Your inquiry is still on your device.';
+    if (submitButton.disabled || !inquiry.reportValidity()) return;
+
+    submitButton.disabled = true;
+    submitButton.textContent = 'Sending…';
+    status.textContent = 'Sending your inquiry…';
+
+    try {
+      const response = await fetch(inquiry.action, {
+        method: 'POST',
+        body: new FormData(inquiry),
+        headers: { Accept: 'application/json' }
+      });
+      if (!response.ok) throw new Error('Submission failed');
+      inquiry.reset();
+      status.textContent = 'Thank you. Your inquiry has been sent.';
+    } catch (error) {
+      status.textContent = 'Your inquiry could not be sent. Please try again.';
+    } finally {
+      submitButton.disabled = false;
+      submitButton.textContent = 'Send inquiry';
+    }
   });
 }

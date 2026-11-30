@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#102a98">
   <title>Contact | Movement Partners</title>
   <link rel="stylesheet" href="styles.css?v=shared2">
-  <script src="site.js" defer></script>
+  <script src="site.js?v=form1" defer></script>
 
 </head>
 <body>
@@ -35,18 +35,19 @@
 <p>Interested in participating, volunteering, or exploring a clinic partnership? Our initial focus is greater Lansing. Ask about availability where you live, study, or work.</p>
 </div>
 <section class="band">
-<h2>Prepare an inquiry</h2>
-<p>Online delivery is not yet available. You can save a draft on your device to share when a contact channel is available. Please leave out medical histories and private patient details.</p><form id="inquiry">
-<label>Name<input id="name" autocomplete="name" required>
+<h2>Send an inquiry</h2>
+<p>Please leave out medical histories and private patient details.</p>
+<form id="inquiry" action="https://formspree.io/f/mrpqwlnd" method="POST">
+<label>Name<input id="name" name="name" autocomplete="name" required>
 </label>
-<label>Email<input id="email" type="email" autocomplete="email" required>
+<label>Email<input id="email" name="email" type="email" autocomplete="email" required>
 </label>
-<label>Inquiry type<select id="type"><option value="general">General question</option><option value="patient">Patient or caregiver</option><option value="volunteer">Student volunteer</option><option value="clinic">Clinic or community partner</option></select>
+<label>Inquiry type<select id="type" name="inquiry_type"><option value="general">General question</option><option value="patient">Patient or caregiver</option><option value="volunteer">Student volunteer</option><option value="clinic">Clinic or community partner</option></select>
 </label>
-<label>Brief message<textarea id="message" rows="4" required></textarea>
+<label>Brief message<textarea id="message" name="message" rows="4" required></textarea>
 </label>
-<button type="submit" disabled>Save inquiry draft</button>
-<p role="status">
+<button type="submit">Send inquiry</button>
+<p role="status" aria-live="polite">
 </p>
 </form>
 </section>
