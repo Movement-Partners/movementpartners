@@ -425,6 +425,28 @@ h1 {
 .site-content .about-panel p { text-align:left; margin-left:0; }
 .portraits { display:flex; gap:1rem; border-bottom:1px solid #b5b6c6; }
 .portraits img { height:130px; max-width:42%; object-fit:contain; }
+.founders-update {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(240px, 40%);
+  gap: clamp(24px, 4vw, 56px);
+  align-items: end;
+}
+.founders-update .portraits {
+  justify-content: center;
+  align-items: end;
+  gap: clamp(8px, 2vw, 24px);
+}
+.founders-update .portraits img {
+  width: calc(50% - 12px);
+  max-width: none;
+  height: clamp(220px, 28vw, 360px);
+  object-fit: contain;
+  object-position: center bottom;
+}
+@media (max-width: 700px) {
+  .founders-update { grid-template-columns: 1fr; }
+  .founders-update .portraits img { height: clamp(200px, 55vw, 300px); }
+}
 .footer-inner { padding-block:32px; display:grid; grid-template-columns:1fr 1fr; gap:24px; }
 .footer-inner strong { font-size:26px; }
 footer p { max-width:42ch; font-size:14px; font-style:italic; line-height:1.5; }
