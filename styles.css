@@ -490,6 +490,25 @@ footer p { max-width:42ch; font-size:14px; font-style:italic; line-height:1.5; }
   text-transform: uppercase;
   -webkit-text-stroke: .5px currentColor;
 }
+.site-content.how-content .opening h1 { font-size: clamp(40px, 4vw, 56px); }
+.site-content.how-content .journey li::marker { color: var(--blue); font-size: 1.35em; font-weight: 900; }
+.site-content.how-content .journey h2 { font-size: clamp(20px, 1.8vw, 26px); }
+.site-content.involved-content .opening h1 {
+  color: var(--blue);
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(26px, 2.6vw, 36px);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -.045em;
+}
+.site-content.about-full {
+  max-width: none;
+  min-height: calc(100vh - 68px);
+  padding: 12px clamp(20px, 3vw, 48px);
+}
+.about-full .about-list { min-height: calc(100vh - 92px); grid-template-rows: repeat(5, minmax(85px, auto)); }
+.about-full .about-row { display: flex; flex-direction: column; }
+.about-full .about-toggle { flex: 1; align-items: center; }
 .team-content .founder-title { margin-block: 0; }
 .team-volunteers {
   display: flex;
