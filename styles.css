@@ -408,7 +408,7 @@ h1 {
 .portraits img { height:130px; max-width:42%; object-fit:contain; }
 .footer-inner { padding-block:32px; display:grid; grid-template-columns:1fr 1fr; gap:24px; }
 .footer-inner strong { font-size:26px; }
-footer p { max-width:42ch; line-height:1.5; }
+footer p { max-width:42ch; font-size:14px; font-style:italic; line-height:1.5; }
 #inquiry { max-width:560px; display:grid; gap:16px; }
 #inquiry label { display:grid; gap:5px; font-weight:700; }
 #inquiry input,#inquiry select,#inquiry textarea { max-width:100%; width:100%; font:inherit; background:white; border:1px solid var(--muted); padding:12px; }
@@ -434,6 +434,8 @@ footer p { max-width:42ch; line-height:1.5; }
   display: flex;
   flex-direction: column;
   min-height: calc(100vh - 68px);
+  padding-top: 16px;
+  padding-bottom: 16px;
 }
 .team-content .team-section-heading {
   margin: 0 0 12px;
@@ -457,7 +459,7 @@ footer p { max-width:42ch; line-height:1.5; }
   padding-top: 40px;
   color: var(--blue);
   font-family: Georgia, 'Times New Roman', serif;
-  font-size: clamp(20px, 2vw, 28px);
+  font-size: clamp(18px, 1.7vw, 24px);
   font-style: italic;
 }
 .photo-strip img { object-position:center 30%; }
