@@ -1,44 +1,72 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#102a98" />
-    <title>contact | movement partners</title>
-    <link rel="stylesheet" href="styles.css?v=interior1" />
-  </head>
-  <body>
-    <main class="page-shell content-page">
-      <section class="showcase" aria-label="Movement Partners navigation">
-        <header class="site-header">
-          <a class="brand" href="./" aria-label="Movement Partners home">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102a98">
+  <title>Contact | Movement Partners</title>
+  <link rel="stylesheet" href="styles.css?v=program1">
+  <script src="site.js" defer></script>
+
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="mast">
+<div class="mast-inner">
+<a class="brand" href="./" aria-label="Movement Partners home">
             <span class="brand-badge"><img class="brand-mark" src="assets/mplogonowords.png" alt="" /></span>
             <span class="brand-name"><span>movement</span><span>partners</span></span>
           </a>
-          <nav class="top-nav" aria-label="Primary navigation">
-            <a href="./">home</a>
-            <a href="about.html">about</a>
-            <a href="team.html">team</a>
-            <a href="news.html">news</a>
-            <a href="contact.html" aria-current="page">contact</a>
-            <a href="volunteer.html">volunteer</a>
-          </nav>
-        </header>
-      </section>
-      <section class="intro" aria-labelledby="page-title">
-        <div class="intro-copy">
-          <h1 id="page-title">contact</h1>
-          <div class="placeholder-copy"><p>More information coming soon.</p></div>
-        </div>
-        <nav class="section-nav" aria-label="Section navigation">
-          <a href="./">home</a>
-          <a href="about.html">about</a>
-          <a href="team.html">team</a>
-          <a href="news.html">news</a>
-          <a href="contact.html" aria-current="page">contact</a>
-          <a href="volunteer.html">volunteer</a>
-        </nav>
-      </section>
-    </main>
-  </body>
+<a class="mobile-volunteer" href="volunteer.html">Volunteer</a>
+<button class="menu-toggle" hidden aria-expanded="false" aria-controls="primary">Menu</button>
+<nav id="primary" aria-label="Primary"><a href="index.html">Home</a>
+<a href="how-it-works.html">How It Works</a>
+<a href="get-involved.html">Get Involved</a>
+<a href="about.html">About</a>
+<a href="team.html">Team</a>
+<a href="news.html">Updates</a>
+<a href="contact.html" aria-current="page">Contact</a>
+<a href="volunteer.html" class="volunteer-link">Volunteer</a>
+</nav>
+</div></header>
+<main id="content" class="site-content">
+<div class="opening">
+<h1>Contact</h1>
+<p>Interested in participating, volunteering, or exploring a clinic partnership? Our initial focus is greater Lansing. Ask about availability where you live, study, or work.</p>
+</div>
+<section class="band">
+<h2>Prepare an inquiry</h2>
+<p>Online delivery is not yet available. You can save a draft on your device to share when a contact channel is available. Please leave out medical histories and private patient details.</p><form id="inquiry">
+<label>Name<input id="name" autocomplete="name" required>
+</label>
+<label>Email<input id="email" type="email" autocomplete="email" required>
+</label>
+<label>Inquiry type<select id="type"><option value="general">General question</option><option value="patient">Patient or caregiver</option><option value="volunteer">Student volunteer</option><option value="clinic">Clinic or community partner</option></select>
+</label>
+<label>Brief message<textarea id="message" rows="4" required></textarea>
+</label>
+<button type="submit" disabled>Save inquiry draft</button>
+<p role="status">
+</p>
+</form>
+</section>
+</main>
+<footer>
+<div class="footer-inner">
+<div><strong>movement partners</strong>
+<p>Free student support for physical activity and everyday wellness.</p>
+</div>
+<nav aria-label="Footer"><a href="index.html">Home</a>
+<a href="how-it-works.html">How It Works</a>
+<a href="get-involved.html">Get Involved</a>
+<a href="about.html">About</a>
+<a href="team.html">Team</a>
+<a href="news.html">Updates</a>
+<a href="contact.html" aria-current="page">Contact</a>
+<a href="volunteer.html" class="volunteer-link">Volunteer</a>
+<a href="patients.html">For Patients</a>
+<a href="clinics.html">For Clinics</a>
+</nav>
+</div></footer>
+</body>
 </html>
